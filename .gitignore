@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+settings.json
+settings-v2.json
+settings-v2.tmp
+settings.tmp
+.instance.lock
+*.log
+test-output/
+build/
+dist/
+tests/fixtures/
+.env
+.env.*
+*.zip

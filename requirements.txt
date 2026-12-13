@@ -1,0 +1,5 @@
+Pillow>=10.4,<13
+winsdk==1.0.0b10
+pywin32>=306
+pygame>=2.6,<3
+requests>=2.32,<3
